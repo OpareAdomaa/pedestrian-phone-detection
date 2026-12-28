@@ -1,0 +1,13 @@
+venv/
+__pycache__/
+*.pyc
+
+# YOLO weights are downloaded automatically by Ultralytics on first run
+*.pt
+
+# Local development files not included in this project
+CLAUDE.md
+claude.md
+bus.jpg
+image_processing.py
+cluade.md
