@@ -37,8 +37,8 @@ Developed and tested with Python 3.14, Ultralytics 8.4.253, PyTorch 2.16 (CPU) a
 ## Installation
 
 ```bash
-git clone <your-repo-url>
-cd Active-Visual-Search
+git clone https://github.com/OpareAdomaa/pedestrian-phone-detection.git
+cd pedestrian-phone-detection
 python -m venv venv
 # Windows:  .\venv\Scripts\Activate.ps1
 # macOS/Linux:  source venv/bin/activate
@@ -153,7 +153,7 @@ The 400 px overlap was chosen after seeing these results on this one image. The 
 
 ## Project structure
 ```
-Active-Visual-Search/
+pedestrian-phone-detection/
 ├── phone_detection.py     # the application
 ├── requirements.txt
 ├── images/street_crowd.jpg
