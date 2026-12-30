@@ -4,6 +4,8 @@ A computer vision tool that analyses a photo of a busy pedestrian street. It det
 
 It uses a pretrained Ultralytics YOLO model (no custom training) and OpenCV, and this README reports results honestly, including where the method fails.
 
+> **Status:** small exploration, tested on a single image. On that image the system found 1 of about 5 visible phones and produced 1 false positive (a water bottle). See [Results](#results) and [Limitations](#limitations).
+
 ![Annotated result](results/street_crowd_result_preview.jpg)
 
 *Green: person linked to a detected phone. Blue: other people. Red: detected phones. The full-resolution output is [`results/street_crowd_result.jpg`](results/street_crowd_result.jpg).*
